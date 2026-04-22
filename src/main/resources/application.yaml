@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: simple-utils-api
+
+
+  json:
+    date-format: yyyy-MM-dd
+    time-zone: UTC
+
+server:
+  port: 8080
+
+logging:
+  level:
+    ru.javahomework: DEBUG
+    org.springframework.web: DEBUG
